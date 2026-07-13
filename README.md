@@ -52,5 +52,5 @@ CGPA: **4.14 / 4.3**
 
 ## Contact
 - GitHub: [Craft931226](https://github.com/Craft931226)
-- Email: yanchaun0970 [at] gmail [dot] com
+- Email: yanchaun0970@gmail.com
 - Location: Taipei, Taiwan
