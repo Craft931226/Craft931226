@@ -1,25 +1,35 @@
 # Justin Chou
 
-Computer Science student at National Central University, with experience in backend development, deployment, and research on optimization under strategic settings.
+Computer Science student at National Central University, with experience in data science, backend development, deployment, and research on optimization under strategic settings.
 
 ## About Me
-I am currently working on practical web systems and research problems that combine software engineering, optimization, and AI-related methods. My interests include backend development, reliable deployment, machine learning, and game-theoretic modeling.
+I work on problems that sit between software engineering, data science, optimization, and AI. My recent experience includes building reusable data-analysis tooling in the financial industry, developing production-oriented web systems, and researching game-theoretic optimization problems.
 
 ## What I Work With
-- **Languages:** Python, C++, JavaScript, Java
+- **Languages:** Python, C++, JavaScript, Java, SQL
+- **Data Science:** pandas, NumPy, SciPy, scikit-learn, LightGBM
 - **Backend:** FastAPI, Django, REST APIs, Node.js
 - **Database:** MySQL, SQLite, MongoDB
 - **Deployment:** Docker, Synology DSM, Render, Railway, Google App Engine
-- **ML/AI Tools:** PyTorch, scikit-learn, LightGBM
+- **ML/AI:** PyTorch, feature analysis, statistical testing, model evaluation
 - **Tools:** Git, GitHub, VS Code
 
 ## Current Focus
-- Building and maintaining production-ready web systems
-- Designing reliable backend workflows and deployment pipelines
+- Building reusable workflows for data analysis and feature validation
+- Designing reliable backend systems and deployment pipelines
 - Studying audit scheduling and optimization with strategic agents
-- Exploring practical machine learning applications
+- Exploring practical machine learning applications in real-world data
 
 ## Experience
+### Data Science Intern
+**Taipei Fubon Bank — Data Science Department, Data R&D Section**  
+*Jul 2026 - Aug 2026*
+- Developed a reusable feature-analysis workflow for binary classification data, combining descriptive statistics, statistical tests, and visualization in a consistent interface
+- Implemented automatic handling for categorical and continuous features, including Chi-square and two-sample Kolmogorov-Smirnov tests with bar, box, and KDE visualizations
+- Built configurable mock-data generation workflows to support reproducible development, missing-value scenarios, and end-to-end testing before working with production data
+- Worked with SQL and transaction-level datasets to engineer and validate behavioral features for downstream risk and fraud-related analysis
+- Expanded automated tests for reproducibility, edge cases, input immutability, and feature-routing logic, and collaborated through GitHub Issues, pull requests, documentation, and code review
+
 ### Full Stack Web Developer & Network Administrator
 **Graduate Institute of Hydrological and Oceanic Science, NCU**  
 *Nov 2025 - Present*
